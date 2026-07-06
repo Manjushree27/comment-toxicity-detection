@@ -26,7 +26,12 @@ LABEL_COLUMNS = [
     'identity_hate',
 ]
 
-STOPWORDS = set(stopwords.words('english'))
+try:
+    STOPWORDS = set(stopwords.words('english'))
+except LookupError:
+    import nltk
+    nltk.download('stopwords', quiet=True)
+    STOPWORDS = set(stopwords.words('english'))
 _URL_PATTERN = re.compile(r'https?://\S+|www\.\S+')
 _NON_ALPHA_PATTERN = re.compile(r'[^a-z\s]')
 _MULTI_SPACE_PATTERN = re.compile(r'\s+')
