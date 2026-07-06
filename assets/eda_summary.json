@@ -1,0 +1,15 @@
+{
+  "total_comments": 159571,
+  "clean_comments": 143346,
+  "toxic_comments": 16225,
+  "label_counts": {
+    "toxic": 15294,
+    "severe_toxic": 1595,
+    "obscene": 8449,
+    "threat": 478,
+    "insult": 7877,
+    "identity_hate": 1405
+  },
+  "avg_comment_length_chars": 394.0732213246768,
+  "max_comment_length_chars": 5000
+}
